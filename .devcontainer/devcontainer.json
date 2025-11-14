@@ -1,0 +1,24 @@
+{
+  "name": "Scala Event Pipeline",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "files.watcherExclude": {
+      "**/target": true,
+      "**/.bloop": true,
+      "**/.metals": true
+    }
+  },
+  "extensions": [
+    "scalameta.metals",
+    "ms-vscode.github-actions",
+    "ms-azuretools.vscode-docker"
+  ],
+  "remoteUser": "vscode",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "postCreateCommand": "sbt update"
+}

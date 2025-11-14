@@ -1,0 +1,6 @@
+.vscode
+.metals*
+target/*
+project/target/*
+project/project/*
+data/output/daily_metrics.jsonl
